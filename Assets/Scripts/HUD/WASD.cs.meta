@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: d28b9590929a29a44a3382faade8791e
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - WASDHUD: {instanceID: 0}
+  - Profile: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

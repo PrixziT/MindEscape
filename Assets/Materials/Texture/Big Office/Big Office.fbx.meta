@@ -1,0 +1,374 @@
+fileFormatVersion: 2
+guid: 88826b4460b6699469bd6f655f2afbe8
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: 091_W_Aya_2K_01_baseColor
+    second: {fileID: 2800000, guid: 36e3f955c64c53c4989653c2af66f8a7, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Black5.001_baseColor
+    second: {fileID: 2800000, guid: cca5a96be318ff24cb09ae25c9b7e1dc, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Black5.001_normal
+    second: {fileID: 2800000, guid: e7ec9c1af36d91443b8a339ed33979f6, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Blue3_baseColor
+    second: {fileID: 2800000, guid: abd80e53d4dc48a48bb2e3b82508f42f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Cabinet_Wood.001_baseColor
+    second: {fileID: 2800000, guid: 65d705baf6e212a499aa79bfe3a66982, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Cube__0_normal
+    second: {fileID: 2800000, guid: 66b9b29c8732af94c963cf36f4d71090, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Esmalte_Preto.001_baseColor
+    second: {fileID: 2800000, guid: 5754815e62b7f6f4197a6c6edb2d44ae, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Esmalte_Preto.001_normal
+    second: {fileID: 2800000, guid: 685d0a38ecd97c943b668f2e75165a5a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Floor_baseColor
+    second: {fileID: 2800000, guid: 4f2b3aec62ac8be408d20b531cb457f4, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Floor_normal
+    second: {fileID: 2800000, guid: 4433537de472eac45a87621b3a3b945a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Green1_baseColor
+    second: {fileID: 2800000, guid: 6f3209bb9fd66eb42a07b72df07d70c8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: LAP_1SCREEN_baseColor
+    second: {fileID: 2800000, guid: b938b4e955d7bba43a03e1d8bf356dd8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Material.001_baseColor
+    second: {fileID: 2800000, guid: ee7a31121ca0501468512dc017ea0980, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Material.001_normal
+    second: {fileID: 2800000, guid: 93ad73ec3817cd44aa16f883d89b6cf1, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Material.002_normal
+    second: {fileID: 2800000, guid: d573f32c741145843b91e756ee73237e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Material.003_baseColor
+    second: {fileID: 2800000, guid: 060ff41b2504af0458ef978593ae0166, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Other_BUdhha.001_baseColor
+    second: {fileID: 2800000, guid: 0c77b6344317ce54f97556e9b207b92b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Other_BUdhha_baseColor
+    second: {fileID: 2800000, guid: 719cbab724b703d45b0d158844d8d34f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: PC-1Wallpaper_baseColor
+    second: {fileID: 2800000, guid: 443c91806476a4e41b908bc17ea5502b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: PC-1_Keyboard_baseColor
+    second: {fileID: 2800000, guid: 94f7cf36adb9776448adaace4b70eb39, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: PC1MOUSE_baseColor
+    second: {fileID: 2800000, guid: 3340bdb967e7b974ea27d19a882b3b96, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: PC1MOUSE_emissive
+    second: {fileID: 2800000, guid: ca8ff689163e4614c99fe739e6605710, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: PC2_CUP_baseColor
+    second: {fileID: 2800000, guid: babc0e3fc167ab444bac23147a8ebdb3, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: PC2_SCREEN_baseColor
+    second: {fileID: 2800000, guid: 08bf03a86ab6fc744a0dff39b10808f5, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: PC2_SCREEN_emissive
+    second: {fileID: 2800000, guid: 4931c6c847925a0489d15ddebfd455bb, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: SURFACE_1_SCREEN_baseColor
+    second: {fileID: 2800000, guid: bec21e6203ac7c645a61e48efca64990, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: SURFACE_2_KEYBOARD_baseColor
+    second: {fileID: 2800000, guid: 73892393f01039845a60454594721f99, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: SURFACE_2_KEYBOARD_normal
+    second: {fileID: 2800000, guid: cc6e74b18bb49b54c8b11a1c4e999db5, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: SURFACE_2_SCREEN_baseColor
+    second: {fileID: 2800000, guid: cc8ab4796ad0b6b4289be6a02cc5f70c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: bamboo_0_baseColor
+    second: {fileID: 2800000, guid: 7bcd4106088ea414f8d6bd84f2c72783, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: bamboo_2_baseColor
+    second: {fileID: 2800000, guid: c27d7e3cba8840041923ba5479ff05a2, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: books.003_baseColor
+    second: {fileID: 2800000, guid: dccd58820d4133141890197516deefab, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: cushion_1_baseColor
+    second: {fileID: 2800000, guid: 88487aa7711d69e4489a84383b994c5a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: floor_0_baseColor
+    second: {fileID: 2800000, guid: bc7a8730e0c68eb48a74fd6139132c5c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: floor_10_baseColor
+    second: {fileID: 2800000, guid: aa351fc61fc787d4b905a67457cbaf6d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: floor_11_baseColor
+    second: {fileID: 2800000, guid: c82ecd3c2d0d5ed41bb0fefb43eb5a48, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: floor_12_baseColor
+    second: {fileID: 2800000, guid: b929839d2de99ca45a88991fb5681f7f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: floor_13_baseColor
+    second: {fileID: 2800000, guid: 9335ae0476f81554a8f427c0bd74f092, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: floor_14_baseColor
+    second: {fileID: 2800000, guid: 4ee18b75a95a5ed4ab8de9ce39873d2b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: floor_15_baseColor
+    second: {fileID: 2800000, guid: 8736c16e5be784f4387d33e05c133428, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: floor_16_baseColor
+    second: {fileID: 2800000, guid: 966761f56d5ddb847a86726ab0526cb9, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: floor_17_baseColor
+    second: {fileID: 2800000, guid: 1648ece551dbcc3469303021ec3f575c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: floor_18_baseColor
+    second: {fileID: 2800000, guid: dde0dbf90e04ddb4da7aeac3e396311f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: floor_1_baseColor
+    second: {fileID: 2800000, guid: 047353c337808c0438514000a184e11d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: floor_2_baseColor
+    second: {fileID: 2800000, guid: fffe8692f89df7249933ba4406653a1f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: floor_3_baseColor
+    second: {fileID: 2800000, guid: 5a6519196d92dd4429c8ad3557f6774f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: floor_4_baseColor
+    second: {fileID: 2800000, guid: faf02ab6524773245975f5c11b5e9c09, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: floor_5_baseColor
+    second: {fileID: 2800000, guid: 86068a20a9ef9534998153eab993e7d3, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: floor_6_baseColor
+    second: {fileID: 2800000, guid: 144d6a4c0adc5304997ee630418a394e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: floor_7_baseColor
+    second: {fileID: 2800000, guid: 1ee25777495979e4e930b61c04ca8d4c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: floor_8_baseColor
+    second: {fileID: 2800000, guid: 27d1f754aee321b4bad10355ef74bc7e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: floor_9_baseColor
+    second: {fileID: 2800000, guid: 6100416e920acf24d91cb50766a0c9d4, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: sofa_baseColor
+    second: {fileID: 2800000, guid: 90812cef5c9b5234b8f3a04910d0f5d4, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
